@@ -14,7 +14,7 @@ All the text lives in **`assets/js/data.js`**. Edit that one file to add jobs, c
 
 ## Brand
 
-The logo is דוד (David in Hebrew) drawn as beams and columns: dalet means "door", vav means "nail" or "connector". Source files are in `assets/brand/`: the personal mark (`01`–`07`), the awards-night backdrop (`08`), the palette (`09`) and the cloud version for business use (`10`–`13`).
+The logo is דוד (David in Hebrew) drawn as beams and columns: dalet means "door", vav means "nail" or "connector". Source files are in `assets/brand/`: the personal mark (`01`–`07`), the awards-night backdrop (`08`), the palette (`09`) the cloud version for business use (`10`–`13`) and the main square logo, light and dark (`16`–`17`).
 
 | Colour | Hex |
 | --- | --- |
